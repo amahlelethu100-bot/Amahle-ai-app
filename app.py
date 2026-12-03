@@ -17,7 +17,7 @@ async def chat(req: ChatRequest):
     try:
         prompt = f"The user's name is {USER_NAME}. Address {USER_NAME} naturally when helpful.\n\nUser message: {req.message}"
         interaction = client.interactions.create(
-            model="gemini-4-hydrogen",
+            model="gemini-3.5-flash-lite",
             input=prompt,
             tools=[{"type": "google_search"}]
         )
